@@ -1,0 +1,8 @@
+.book-parent{
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.book-parent :hover{
+  background-color: var(--ravenclaw-bronze);
+}

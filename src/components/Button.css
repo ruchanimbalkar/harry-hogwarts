@@ -1,0 +1,25 @@
+button {
+    background-color: var(--gryffindor-red);
+    border-radius: 10px;
+    color: var(--gryffindor-gold);
+    border: 2px solid var(--gryffindor-gold);
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+  
+/* Hover effect: glowing gold aura */
+button:hover {
+    box-shadow: 0 0 15px var(--gryffindor-gold), 0 0 25px var(--magic-glow);
+    transform: scale(1.1); /* slight bounce effect */
+}
+  
+/* Active effect: press animation */
+button :active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px var(--gryffindor-gold);
+}
+  

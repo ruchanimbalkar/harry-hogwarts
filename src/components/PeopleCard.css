@@ -1,0 +1,18 @@
+.people-card{
+    background-color: var( --ravenclaw-blue);
+    color: var(--magic-glow);
+    border-radius: 10px;
+    margin: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.people-card img{
+    border: 0.1rem solid var(--magic-glow);
+    width: 20%;
+}
+
+
+.people-card:hover{
+    border: 0.4rem dashed var(--magic-glow);
+}
