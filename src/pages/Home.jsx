@@ -1,7 +1,6 @@
 // pages/Home.jsx
 //import components
-import  "../components/Home.css";
-import Button from "../components/Button.jsx"; 
+import GameCard from "../components/GameCard.jsx"; 
 //import data
 import data from "../Data.js";
 //import useState
@@ -39,51 +38,43 @@ export default function Home() {
     return (<>
         <h2>⚡ Welcome to the Wizarding World of Harry Potter! ✨</h2>
         <main>
-            <div className="parent">
-                <div className="child sorting-hat">
-                    <h2> The Sorting Hat</h2>
-                    <h3> Click the hat to be sorted in a Hogwarts House </h3>
-                    <Button 
-                        onClick={() => handleClick("house")} 
-                        text={wizardEmoji}
-                    />
-                   <p>
-                        {house.emoji} {house.name} {house.emoji} {house.description}
-                    </p>                  
-                </div>
+            <div className="parent">        
+                <GameCard
+                    className="child sorting-hat"
+                    headingTwo = "The Sorting Hat"
+                    headingThree ="Click the hat to be sorted in a Hogwarts House" 
+                    onClick={() => handleClick("house")} 
+                    buttonText = {wizardEmoji}
+                    result= { `${house.emoji}  ${house.name}  ${house.emoji}  ${house.description}`}
+                />
 
-                <div className="child prediction-card">
-                    <h2> {crystalBallEmoji} Trelawney's Predictions {crystalBallEmoji}</h2>
-                    <h3> Click the crystal ball for a prediction </h3>
-                    <Button 
-                        onClick={() => handleClick("prediction")} 
-                        text={crystalBallEmoji}
-                    />
-                    <p>{prediction}
-                   </p> 
-               </div>
+                <GameCard
+                    className="child prediction-card"
+                    headingTwo = {`${crystalBallEmoji} "Trelawney's Predictions" ${crystalBallEmoji}`}
+                    headingThree ="Click the crystal ball for a prediction" 
+                    onClick={() => handleClick("prediction")} 
+                    buttonText={crystalBallEmoji}
+                    result={prediction} 
+                />
 
-                <div className="child patronus-card">
-                <h2>  Patronus Charm  </h2>
-                    <h3> Find your patronus </h3>
-                    <Button 
-                        onClick={() => handleClick("patronus")} 
-                        text={wandEmoji}
-                    />
-                    <p>
-                        {patronus.emoji} {patronus.name}
-                    </p>                  
-                </div>
+                <GameCard
+                    className="child patronus-card"
+                    headingTwo = "Patronus Charm"
+                    headingThree ="Find your patronus" 
+                    onClick={() => handleClick("patronus")} 
+                    buttonText = {wandEmoji}
+                    result={`${patronus.emoji}  ${patronus.name}`}
+                />
 
-                <div className="child magical-pet">
-                <h2>  Magical Pets </h2>
-                    <h3> Find your magical pet </h3>
-                    <Button 
-                        onClick={() => handleClick("pets")} 
-                        text= {petEmoji}
-                    />
-                    <p>  {pet.name} {pet.emoji} </p>
-                </div>
+                <GameCard
+                    className="child magical-pet"
+                    headingTwo = "Magical Pets"
+                    headingThree ="Find your magical pet" 
+                    onClick={() => handleClick("pets")} 
+                    buttonText = {petEmoji}
+                    result={`${pet.name} ${pet.emoji}`}
+                />
+    
             </div>
         </main>
     </>);
